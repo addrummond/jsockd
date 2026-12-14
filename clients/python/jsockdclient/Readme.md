@@ -8,7 +8,7 @@ A Python client for JSockD (QuickJS socket daemon).
 
 ```sh
 # __jsockd_version_check__
-uv add "jsockdclient @ git+https://github.com/addrummond/jsockd@v0.1.7#subdirectory=clients/python/jsockdclient"
+uv add "jsockdclient @ git+https://github.com/addrummond/jsockd@v0.1.8#subdirectory=clients/python/jsockdclient"
 ```
 
 ## Quick start
