@@ -14,7 +14,7 @@ if [ -z "$MAKE" ]; then
     fi
 fi
 
-QUICKJS_COMMIT=712e8c0ca26949477c38f91dbaf955cc48e2f261
+QUICKJS_COMMIT=1cbb32a0b5d235b04cfffb55889958b4ea147fed
 
 FILC_VERSION=0.687
 FILC_CLANG="${FILC_CLANG:-$HOME/filc-${FILC_VERSION}-linux-x86_64/build/bin/clang}"
